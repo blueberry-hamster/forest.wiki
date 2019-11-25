@@ -11,4 +11,12 @@ I want to utilize react's rendering functionality, so that my tree generator' UX
 #### 4. HTML, Sass
 This is pretty straight-forward. I just have to make sure that sass works with React.
 
-**I will try to tackle the challenges with the general pattern of: 1) Googling 2) Docs 3) YouTube 4) Udacity/consider refactoring 5) refactor. **
+
+***
+
+****I will try to tackle the challenges with the general pattern of:**** 
+1) Googling 
+2) Docs 
+3) YouTube 
+4) Udacity/consider refactoring 
+5) refactor. 
